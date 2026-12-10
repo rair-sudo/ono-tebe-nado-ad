@@ -23,7 +23,7 @@
 
 .header__logo {
   display: block;
-  width: 148px;
+  width: 132px;
 }
 
 .header__logo img {
@@ -43,6 +43,7 @@
 .header__address {
   justify-self: end;
   width: 240px;
+  padding-right: 24px;
 }
 
 a {
@@ -182,6 +183,7 @@ a {
   font-weight: 700;
   line-height: 1.2;
   text-decoration: underline;
+  text-underline-offset: 3px;
   text-transform: uppercase;
 }
 
